@@ -148,7 +148,7 @@ class WeRadyus:Window {
  var dock=new DockPanel{Margin=new Thickness(24)};Content=dock;
  var top=new StackPanel();DockPanel.SetDock(top,Dock.Top);dock.Children.Add(top);
  var header=new WrapPanel();top.Children.Add(header);
- var mark=new System.Windows.Media.Imaging.BitmapImage(new Uri(Path.Combine(root,"WeRadyus.ico")));Icon=mark;
+ ImageSource mark=null;try{mark=System.Windows.Media.Imaging.BitmapFrame.Create(new Uri(Path.Combine(root,"WeRadyus.ico")));Icon=mark;}catch(Exception ex){TraceLog.Write("ICON",ex);}
  header.Children.Add(new Image{Source=mark,Width=54,Height=54,Margin=new Thickness(0,0,12,0)});
  header.Children.Add(new TextBlock{Text="WeRadyus",VerticalAlignment=VerticalAlignment.Center,FontSize=30,FontWeight=FontWeights.Bold,Foreground=ColorOf("#00C8FF"),Margin=new Thickness(0,0,28,0)});
  radioBtn=Btn(header,"Radio",()=>Mode(false));podBtn=Btn(header,"Podcast",()=>Mode(true));

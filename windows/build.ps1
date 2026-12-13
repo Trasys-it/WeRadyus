@@ -20,7 +20,7 @@ if ($env:GITHUB_ACTIONS -ne 'true') {return}
 $dir = "$env:LOCALAPPDATA\Programs\WeRadyus"
 $exe = Get-Item out\WeRadyus-Setup-0.1.2-beta.exe
 Test-ProcessExit $exe.FullName '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART'
-Test-ProcessExit "$dir\WeRadyus.exe" '--smoke-test'
+try { Test-ProcessExit "$dir\WeRadyus.exe" '--smoke-test' } finally { Get-Content "$dir\WeRadyus.log" -ErrorAction SilentlyContinue }
 $trace = Get-Content "$dir\WeRadyus.log" -Raw
 Write-Host $trace
 if ($trace -notmatch "OPEN RADIO" -or $trace -notmatch "OPEN PODCAST" -or $trace -notmatch "PROBE OK" -or $trace -notmatch "PLAYER ") {throw "Player probe failed"}
