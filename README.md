@@ -4,10 +4,10 @@ WeRadyus è un lettore multimediale open source di TRASYS per ascoltare radio in
 
 ## Cosa puoi fare
 
-| Funzione | Android 0.191 | Android Auto | Windows 0.1 beta |
+| Funzione | Android 0.191 | Android Auto | Windows 0.1.2 beta |
 | --- | --- | --- | --- |
 | Radio | Ricerca, ascolto e riordino dei preferiti | Ascolto e preferiti del telefono | Ricerca, ascolto e preferiti locali |
-| Podcast | Catalogo, feed RSS, cronologia e ripresa | Ricerca, canali preferiti, recenti e scaricati | Catalogo italiano, episodi e preferiti |
+| Podcast | Catalogo, feed RSS, cronologia e ripresa | Ricerca, canali preferiti, recenti e scaricati | Catalogo per mercato, episodi e preferiti |
 | Ascolto offline | Download nel formato originale | Puntate già scaricate sul telefono | Episodi MP3 fino a 512 MB |
 | TV | Ricerca per Paese e categoria, preferiti e schermo intero | Solo audio radio e podcast | Funzione assente |
 
@@ -20,7 +20,7 @@ WeRadyus consulta [Radio Browser](https://www.radio-browser.info/), il catalogo 
 ## Per sviluppatori
 
 - [Android e Android Auto](android/) · Android 6 o successivo, SDK di compilazione 36. Apri la cartella Android come progetto Gradle. Leggi le [note della versione](android/RELEASE-0.191.txt) e i [test](android/tests/). Il comportamento dei comandi in auto richiede verifica su unità reale.
-- [Windows](windows/) · C# e WPF per Windows 10 e 11. Il [setup sperimentale](windows/Leggimi.txt) compila sul PC. Build e riproduzione restano da verificare su Windows.
+- [Windows](windows/) · C# e WPF per Windows 10 e 11. [Scarica la beta](https://github.com/Trasys-it/WeRadyus/releases) o consulta la [guida](windows/Leggimi.txt). Il pulsante Apri log mostra il registro locale del player.
 
 Per compilare Android usa un keystore di sviluppo personale con alias `weradyus`. Imposta la proprietà Gradle utente `weradyusKeystore` con il percorso assoluto e le variabili `WERADYUS_STORE_PASSWORD` e `WERADYUS_KEY_PASSWORD`. Da `android/` esegui `gradle :app:assembleDebug`. Una firma personale non consente di aggiornare l'app ufficiale. Tieni chiavi e password fuori dal repository.
 

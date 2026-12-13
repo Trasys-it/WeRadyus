@@ -1,10 +1,9 @@
-## WeRadyus per Windows 10 e 11
-Scarica **WeRadyus-Setup-0.1.1-beta.exe**. Chiudi la versione precedente e avvia il setup per il tuo utente. Richiede .NET Framework 4.8 e i componenti multimediali di Windows. L'installer non è firmato digitalmente. Il file SHA256SUMS.txt permette di verificarne l'integrità.
+## Windows 0.1.2 Beta · Diagnostica del player
 
-- Cerca radio per nome o lascia vuota la ricerca per le stazioni italiane.
-- Cerca podcast, salva i preferiti e scarica episodi MP3 per l'ascolto offline.
-- Disinstalla da Impostazioni → App. I preferiti e i download restano sul PC.
+Chiudi WeRadyus e installa **WeRadyus-Setup-0.1.2-beta.exe** sopra la beta precedente. Richiede Windows 10 o 11 con .NET Framework 4.8 e componenti multimediali. Installer non firmato.
 
-Beta sperimentale. Il test automatico verifica installazione, apertura della finestra e disinstallazione. Audio, cataloghi e download reali richiedono ancora una prova su PC. TV e sincronizzazione Android non sono incluse.
+- Icona e colori ripresi da Android. Sezioni Radio e Podcast, preferiti separati e comandi di salto di 10 secondi.
+- Radio per nome, continente, Paese, genere e HQ (almeno 256 kbps). Podcast per mercato, titolo, argomento, categoria o indirizzo RSS.
+- Player isolato in un processo separato. Per diagnosticare problemi usa **Apri log** e cerca le ultime righe di WeRadyus.log nella cartella di installazione. Il file rimane locale e ruota a 1 MiB con una copia precedente.
 
-Sorgenti GPL-3.0-only negli archivi allegati. Per segnalare problemi usa le Issues indicando la versione di Windows e i passaggi per riprodurli.
+Test automatici con sorgenti locali non disponibili per verificare la gestione degli errori. La riproduzione reale e le periferiche audio richiedono verifica su PC. TV e sincronizzazione Android non incluse. Sorgenti GPL-3.0-only.

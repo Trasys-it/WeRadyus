@@ -1,12 +1,12 @@
-WeRadyus | Windows 0.1.1 Beta | TRASYS
+WeRadyus | Windows 0.1.2 Beta | TRASYS
 Windows 10/11 con .NET Framework 4.8 e componenti multimediali.
-Avvia WeRadyus-Setup-0.1.1-beta.exe. Installazione per utente, senza firma digitale.
+Avvia WeRadyus-Setup-0.1.2-beta.exe. Installazione per utente, senza firma digitale.
 Sorgenti GPL-3.0-only disponibili su https://github.com/Trasys-it/WeRadyus
 Per compilare manualmente dai sorgenti usa Installa.cmd.
 In caso di errore conserva la schermata con i dettagli. Non disabilitare le protezioni di sistema.
 
 Prova rapida
-1. Premi Cerca radio a campo vuoto per le radio italiane oppure inserisci un nome.
+1. Seleziona Radio, scegli un Paese o un genere e premi Cerca.
 2. Fai doppio clic per ascoltare. Prova volume, pausa, ripresa e stop.
 3. Usa + / - Preferiti e verifica la lista dopo aver riavviato il programma.
 4. Digita il titolo di un podcast e premi Cerca podcast. Doppio clic sulla serie per gli episodi.
@@ -16,3 +16,5 @@ Prova rapida
 La ricerca invia i termini a Radio Browser o Apple (catalogo italiano). La riproduzione online contatta i fornitori dei flussi e dei feed RSS. Compatibilita audio dipendente da Windows. Download solo per episodi dichiarati MP3 dal server, massimo 512 MB, senza conversione. TV, sincronizzazione Android e importazione preferiti assenti.
 Per disinstallare chiudi l'app e usa Impostazioni > App (Disinstalla.cmd per installazioni manuali). I dati restano in
 %LOCALAPPDATA%\Programs\WeRadyus
+
+Seleziona Radio o Podcast e premi Cerca. Usa Apri log per individuare WeRadyus.log nella cartella di installazione. Il log resta locale.

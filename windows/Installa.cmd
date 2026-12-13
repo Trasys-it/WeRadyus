@@ -6,7 +6,8 @@ set "net=%SystemRoot%\Microsoft.NET\Framework64\v4.0.30319"
 if not exist "%net%\csc.exe" set "net=%SystemRoot%\Microsoft.NET\Framework\v4.0.30319"
 if not exist "%dest%" mkdir "%dest%"
 echo WeRadyus per Windows - compilazione e installazione in corso
-"%net%\csc.exe" /nologo /target:winexe /platform:anycpu /optimize+ /out:"%dest%\WeRadyus.exe" /r:"%net%\WPF\PresentationCore.dll" /r:"%net%\WPF\PresentationFramework.dll" /r:"%net%\WPF\WindowsBase.dll" /r:System.Xaml.dll /r:System.Web.Extensions.dll /r:System.Xml.Linq.dll WeRadyus.cs
+powershell -NoProfile -Command "[IO.File]::WriteAllBytes((Join-Path $env:dest WeRadyus.ico),[Convert]::FromBase64String((Get-Content icon.b64 -Raw)))"
+"%net%\csc.exe" /nologo /target:winexe /platform:anycpu /optimize+ /out:"%dest%\WeRadyus.exe" /r:"%net%\WPF\PresentationCore.dll" /r:"%net%\WPF\PresentationFramework.dll" /r:"%net%\WPF\WindowsBase.dll" /r:System.Xaml.dll /r:System.Web.Extensions.dll /r:System.Xml.Linq.dll /win32icon:"%dest%\WeRadyus.ico" WeRadyus.cs Audio.cs
 if errorlevel 1 goto failed
 copy /y "Disinstalla.cmd" "%dest%\" >nul
 if errorlevel 1 goto failed

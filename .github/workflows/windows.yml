@@ -21,4 +21,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create windows-v0.1.1-beta windows/out/WeRadyus-Setup-0.1.1-beta.exe windows/out/SHA256SUMS.txt --target $env:GITHUB_SHA --prerelease --title "WeRadyus per Windows 0.1.1 Beta" --notes-file windows/release.md
+          gh release create windows-v0.1.2-beta windows/out/WeRadyus-Setup-0.1.2-beta.exe windows/out/SHA256SUMS.txt --target $env:GITHUB_SHA --prerelease --title "WeRadyus per Windows 0.1.2 Beta" --notes-file windows/release.md
