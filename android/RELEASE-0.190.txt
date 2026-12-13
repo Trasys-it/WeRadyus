@@ -1,0 +1,7 @@
+WeRadyus 0.190 (versionCode 46)
+
+Android Auto: Podcast > Scaricati. La lista vuota non elimina il tab Podcast. I podcast in auto restano esclusivamente offline.
+Compatibilità: eliminate chiamate a metodi delle versioni Android più recenti da avvio/caricamento radio, RSS, copertine e gestione file.
+Conservati applicazione, firma originale, dati, preferiti, download e condivisione.
+
+Verifiche su host: build e firma APK, audit statico API 23, test JVM e SQLite. Nessun test effettuato sui telefoni o su Android Auto reale.

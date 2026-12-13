@@ -1,0 +1,20 @@
+WeRadyus | Windows Beta 0.1 | TRASYS
+Prima implementazione desktop indipendente, basata sui cataloghi della versione Android 0.191.
+Pacchetto sperimentale non firmato. Compilazione e avvio su Windows da verificare.
+
+Windows 10/11 con .NET Framework 4.8 o successivo, Windows PowerShell e componenti multimediali Windows.
+Estrai tutto lo ZIP in una cartella locale e fai doppio clic su Installa.cmd.
+Il setup usa il compilatore C# di Windows. Non richiede privilegi di amministratore.
+In caso di errore conserva la schermata con i dettagli. Non disabilitare le protezioni di sistema.
+
+Prova rapida
+1. Premi Cerca radio a campo vuoto per le radio italiane oppure inserisci un nome.
+2. Fai doppio clic per ascoltare. Prova volume, pausa, ripresa e stop.
+3. Usa + / - Preferiti e verifica la lista dopo aver riavviato il programma.
+4. Digita il titolo di un podcast e premi Cerca podcast. Doppio clic sulla serie per gli episodi.
+5. Seleziona un episodio e premi Scarica episodio MP3. Attendi la conferma prima di chiudere.
+6. Disconnetti la rete e apri Download per ascoltare il file. Apri cartella permette di gestire gli MP3.
+
+La ricerca invia i termini a Radio Browser o Apple (catalogo italiano). La riproduzione online contatta i fornitori dei flussi e dei feed RSS. Compatibilita audio dipendente da Windows. Download solo per episodi dichiarati MP3 dal server, massimo 512 MB, senza conversione. TV, sincronizzazione Android e importazione preferiti assenti.
+Per disinstallare chiudi l'app e apri Disinstalla.cmd. I dati restano in
+%LOCALAPPDATA%\Programs\WeRadyus

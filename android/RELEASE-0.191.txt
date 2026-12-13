@@ -1,0 +1,10 @@
+WeRadyus 0.191 (versionCode 47)
+
+Android Auto > Podcast:
+- Cerca podcast: scoperta per mercato, continenti e nazioni; ricerca per nome con lente/voce di Android Auto.
+- Canali preferiti: stessi canali salvati sul telefono, apertura delle puntate RSS e riproduzione online.
+- Ascoltati di recente: cronologia condivisa.
+- Scaricati: puntate locali disponibili offline; nessuno streaming automatico se il file è stato cancellato.
+
+Ripristinati ricerca e ascolto online in auto. Conservate le correzioni per telefoni datati della 0.190, i download, la condivisione e i dati esistenti.
+Build e verifiche su host; interfaccia e comandi di ricerca da verificare su Android Auto reale. Posizione della lente/tastiera e disponibilità del comando vocale dipendono dall'autoradio e da Android Auto.

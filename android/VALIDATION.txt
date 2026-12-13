@@ -1,0 +1,6 @@
+0.191 validation
+Offline assembleDebug PASS; original signing identity verified; zipalign 16KiB PASS.
+PlatformApiAudit: 3055 compiled method references; zero platform methods introduced after API 23. This is not a full Android Lint or dependency/device audit.
+AutoPodcastsContractTest.py PASS: actual production browse/queue class with host adapters, not real Android Auto or publisher network. See validation/auto-podcasts-contract.log.
+Existing CompatIoTest, PodcastFeedTest, PlayerUpdatesTest and host SQLite favorites/migration tests PASS.
+Android Lint unavailable (lint-gradle 32.4.0 absent from offline kit). No emulator, DHU or head-unit run.
