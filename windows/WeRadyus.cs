@@ -27,9 +27,11 @@ class WeRadyus:Window {
  List<Entry> favorites=new List<Entry>();
  int revision;
  bool busy;
- [STAThread] static void Main(){
+ [STAThread] static void Main(string[] args){
  ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
- new Application().Run(new WeRadyus());
+ var app = new Application(); var window = new WeRadyus();
+ if(args.Contains("--smoke-test")) window.ContentRendered += (s,e) => window.Close();
+ app.Run(window);
  }
  Brush ColorOf(string s){return (Brush)new BrushConverter().ConvertFromString(s);}
  Button Btn(Panel p,string title,Action click){
@@ -99,7 +101,7 @@ class WeRadyus:Window {
  try{File.WriteAllText(fav,json.Serialize(copy));favorites=copy;status.Text="Preferiti aggiornati. Premi Preferiti per vedere la lista.";}catch(Exception e){status.Text=e.Message;}
  }
  WeRadyus(){
- Title="WeRadyus   /   Windows Beta 0.1";Width=930;Height=660;MinWidth=740;MinHeight=510;
+ Title="WeRadyus   /   Windows 0.1.1 Beta";Width=930;Height=660;MinWidth=740;MinHeight=510;
  Background=ColorOf("#091826");Foreground=Brushes.White;FontSize=15;
  Directory.CreateDirectory(folder);
  var dock=new DockPanel{Margin=new Thickness(24)};Content=dock;
